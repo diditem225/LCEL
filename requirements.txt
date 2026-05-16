@@ -1,0 +1,12 @@
+# LangChain Core Dependencies
+langchain-core
+langchain-community
+
+# Groq Integration
+langchain-groq
+
+# Web Framework
+flask
+
+# Environment Management
+python-dotenv
